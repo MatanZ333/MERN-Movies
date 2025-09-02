@@ -1,0 +1,56 @@
+[
+  {
+    "id": "68934e960696c33dbf2f8929",
+    "permissions": [
+      "View Movies",
+      "Create Movies",
+      "Delete Movies",
+      "Update Movie",
+      "View Subscriptions",
+      "Create Subscriptions",
+      "Delete Subscriptions",
+      "Update Subscriptions"
+    ]
+  },
+  {
+    "id": "f50ab526-3af3-4a55-b99f-92090f8311b0",
+    "permissions": [
+      "Update Movie",
+      "Delete Movies"
+    ]
+  },
+  {
+    "id": "4adbb673-5c4a-4818-b773-4f08bf7a1a04",
+    "permissions": [
+      "View Subscriptions",
+      "Create Subscriptions",
+      "Delete Subscritpions"
+    ]
+  },
+  {
+    "id": "68949536cbb3bfe84ab0fc46",
+    "permissions": [
+      "View Movies",
+      "Create Movies",
+      "Delete Movies",
+      "Update Movie",
+      "View Subscriptions",
+      "Create Subscriptions",
+      "Delete Subscriptions",
+      "Update Subscriptions"
+    ]
+  },
+  {
+    "id": "68b55b5e6214ed46a15b19d7",
+    "permissions": [
+      "View Movies",
+      "Create Movies",
+      "Delete Movies",
+      "Update Movie",
+      "View Subscriptions",
+      "Create Subscriptions",
+      "Delete Subscriptions",
+      "Update Subscriptions"
+    ]
+  }
+]
